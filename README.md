@@ -72,15 +72,16 @@ Undergraduate Researcher @ **RIC (UTEC)** · President @ **IEEE RAS UTEC**
 
 ---
 
-## Research & Leadership
+## Research, Leadership & Recognitions
 
 - **Undergraduate Researcher — RIC, UTEC** *(Apr 2025 – Present)*
-  - Engineered the open electronic/pneumatic architecture of the [post-stroke soft robotic rehabilitation glove](https://github.com/sergio-beltran-abalos/soft-robotic-rehab-glove-ric) (*JOPICF 2026 Poster #1788455*).
+  - Engineered the open electronic/pneumatic architecture of the [post-stroke soft robotic rehabilitation glove](https://github.com/sergio-beltran-abalos/soft-robotic-rehab-glove-ric) — presented at **2.5 JOPICF 2026** *(RIdeC & AEPIF, Poster #1788455)* and recognized at the **UTEC ELMT 2026-1 Projects Fair**.
   - Contributed to a **PRISMA 2020 systematic review** (~40 studies) on parallel mechanisms for rehabilitation and assistance.
 - **President — IEEE RAS UTEC** *(Jan 2026 – Present)*
   - Lead a **10-member board**; directed **RAS LATAM 2026** *(11 chapters/sections across 7 countries)* and **Battle RAS 2026** *(20 teams across Peru)*.
 - **Director of Events & Institutional Image — IEEE RAS UTEC** *(2025)*
-  - Led **40+ robotics & technology initiatives** for 100+ students across 6+ universities; recipient of the *IEEE RAS Peru Spirit & Commitment Award 2025*.
+  - Led **40+ robotics & technology initiatives** for 100+ students across 6+ universities.
+- **Selected Recognitions:** *CNPS National Finalist* (Top 24 / 200+ — NEX-Sat 1U CubeSat) · *JOPICF 2026 Scientific Poster Presenter* (RIdeC & AEPIF) · *UTEC ELMT 2026-1 Outstanding Participation* (2 projects) · *IEEE RAS Peru Spirit & Commitment Award 2025*.
 
 ---
 
