@@ -69,6 +69,7 @@ Undergraduate Researcher @ **RIC (UTEC)** · President @ **IEEE RAS UTEC**
 - **Quadruped Robot Platform (IEEE RAS UTEC × AWS)** *(Ongoing)* — Leading development of a legged robotics platform combining reinforcement learning locomotion control with high-level agentic reasoning via Amazon Bedrock.
 - **Automated Assembly Plant** — Conveyor and pick-and-place automation in Factory I/O with Siemens S7-1200 Ladder logic (including E-stop), Festo pneumatic/vacuum and 1:30 three-phase gearmotor sizing, and complete Autodesk Fusion 360 plant CAD.
 - [**Aethera M5**](https://github.com/sergio-beltran-abalos/aethera-m5) — Non-clinical student orientation assistant built with Python, Gradio, and input/output LLM guardrails.
+- [**UTEC Student Wellbeing — Statistical Analysis**](https://github.com/sergio-beltran-abalos/utec-student-wellbeing-statistical-analysis) ([Live HTML Report](https://sergio-beltran-abalos.github.io/utec-student-wellbeing-statistical-analysis/)) — Statistical and operational service diagnostics in R/RStudio (*n* = 201, 29 variables; \	idyverse\, \ggplot2\, Bayes theorem, Logistic/Normal goodness-of-fit; **20/20** project).
 
 ---
 
@@ -92,6 +93,6 @@ Undergraduate Researcher @ **RIC (UTEC)** · President @ **IEEE RAS UTEC**
 | **Robotics & Control** | ROS 2 Humble, micro-ROS, RViz2/URDF, Forward & Inverse Kinematics (DLS), Quintic Trajectories, PID / GA-PI / Fuzzy / ANFIS, NARX Identification, OpenCV, MATLAB/Simulink, AWS Bedrock |
 | **Embedded & Software** | C/C++, Python, ESP32 (ESP-IDF), ATmega328P, Arduino, Raspberry Pi, Git, UART, I2C, SPI, PWM |
 | **Industrial Automation** | Siemens S7-1200 PLC, TIA Portal, Ladder (LAD), `NORM_X`/`SCALE_X`, WinCC KTP700 HMI, PROFINET, Factory I/O, FluidSIM, Festo Electropneumatics & Electrohydraulics |
-| **Electronics, CAD & Data** | KiCad (2-layer PCB), Autodesk Fusion 360, Autodesk Inventor, Power BI, Excel |
+| **Electronics, CAD & Data** | KiCad (2-layer PCB), Autodesk Fusion 360, Autodesk Inventor, R / RStudio (\	idyverse\, \ggplot2\), Power BI, Excel |
 
 **Languages:** Spanish (Native) · English (Advanced — TOEFL ITP)
