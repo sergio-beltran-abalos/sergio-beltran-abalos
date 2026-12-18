@@ -47,9 +47,9 @@ Undergraduate Researcher @ **RIC (UTEC)** · Chair / President @ **IEEE RAS UTEC
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/sergio-beltran-abalos/nexum-1u-cubesat-validation">
-        <img src="assets/cards/card_cubesat.png" alt="NEX-Sat 1U CubeSat Qualification" width="100%" />
+        <img src="assets/cards/card_cubesat.png" alt="NEX-Sat 1U CubeSat Prototype Validation" width="100%" />
       </a>
-      <h3><a href="https://github.com/sergio-beltran-abalos/nexum-1u-cubesat-validation">NEX-Sat — 1U CubeSat Qualification</a></h3>
+      <h3><a href="https://github.com/sergio-beltran-abalos/nexum-1u-cubesat-validation">NEX-Sat — 1U CubeSat Prototype Validation</a></h3>
       <p>Assembled the 1U chassis and built a <strong>100 Hz Arduino DAQ</strong> for prototype thermal cycling (-1.5 °C to 51.6 °C), PSD vibration (<strong>5.19 g</strong>), and impact (<strong>23.7 g</strong>) bench tests, with no observed structural damage. <strong>CNPS Top 24 / 200+</strong>.</p>
       <p><code>ESP32 / LoRa</code> · <code>Arduino DAQ</code> · <code>PSD Vibration</code> · <code>CNPS</code></p>
     </td>
