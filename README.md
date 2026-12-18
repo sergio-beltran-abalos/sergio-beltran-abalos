@@ -20,7 +20,7 @@ Undergraduate Researcher @ **RIC (UTEC)** · Chair / President @ **IEEE RAS UTEC
       <h3><a href="https://github.com/sergio-beltran-abalos/4dof-pcb-screwing-manipulator">4-DOF Serial Manipulator for PCB Screwing</a></h3>
       <p>Owned high-level control: architected <strong>ROS 2 Humble</strong> nodes with Damped Least Squares (DLS) inverse kinematics, quintic trajectories, an RViz2 URDF digital twin, and overhead OpenCV hole detection, bridged to ESP32 via <strong>micro-ROS at 50 Hz</strong>.</p>
       <p>Integrated the team's high-level controller with a custom 2-layer KiCad PCB. Reported prototype results: <strong>0.8 mm mean positioning error</strong> (2.0 mm max) and <strong>100% hole detection in the documented PCB demonstration</strong>.</p>
-      <p><a href="https://github.com/sergio-beltran-abalos/4dof-pcb-screwing-manipulator">Repository</a> · <a href="https://youtube.com/shorts/tFkdfhnoOUY?feature=share">Demo Video</a></p>
+      <p><a href="https://github.com/sergio-beltran-abalos/4dof-pcb-screwing-manipulator">Repository</a> · <a href="https://github.com/sergio-beltran-abalos/4dof-pcb-screwing-manipulator/tree/main/ros2_ws">ROS 2 source &amp; URDF</a> · <a href="https://youtube.com/shorts/tFkdfhnoOUY?feature=share">Demo Video</a></p>
     </td>
   </tr>
 </table>
@@ -34,6 +34,7 @@ Undergraduate Researcher @ **RIC (UTEC)** · Chair / President @ **IEEE RAS UTEC
       <h3><a href="https://github.com/sergio-beltran-abalos/openmanipulator-x-intelligent-control">OpenMANIPULATOR-X — 6-Controller Study</a></h3>
       <p>Designed the Genetic Algorithm-optimized PI baseline within a six-controller comparative study. Evaluated control against NARX-identified Dynamixel X430 dynamics and physical hardware at <strong>100 Hz</strong>. GA-PI achieved <strong>0.0459 rad (2.6°) simulation RMSE</strong>.</p>
       <p><code>MATLAB/Simulink</code> · <code>NARX</code> · <code>GA-PI</code> · <code>Dynamixel X430</code></p>
+      <p><a href="https://github.com/sergio-beltran-abalos/openmanipulator-x-intelligent-control/tree/main/matlab">Simulink models &amp; reproduced results</a> · <a href="https://github.com/sergio-beltran-abalos/openmanipulator-x-intelligent-control/tree/main/ros2_diagnostics">ROS 2 diagnostics</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sergio-beltran-abalos/plc-hmi-pneumatic-hydraulic-automation">
@@ -42,6 +43,7 @@ Undergraduate Researcher @ **RIC (UTEC)** · Chair / President @ **IEEE RAS UTEC
       <h3><a href="https://github.com/sergio-beltran-abalos/plc-hmi-pneumatic-hydraulic-automation">Siemens S7-1200 PLC &amp; WinCC KTP700 HMI</a></h3>
       <p>Programmed TIA Portal Ladder logic (SET/RESET sequencers, TON/CTU, 8-group cascades, <code>NORM_X</code>/<code>SCALE_X</code> <strong>0–10 V</strong> pressure &amp; RPM scaling) with a 2-screen PROFINET HMI, FluidSIM validation, and physical Festo bench commissioning.</p>
       <p><code>Siemens S7-1200</code> · <code>TIA Portal</code> · <code>WinCC KTP700</code> · <code>Festo</code></p>
+      <p><a href="https://github.com/sergio-beltran-abalos/plc-hmi-pneumatic-hydraulic-automation/blob/main/docs/lab_evidence.md">Original Ladder networks and bench evidence</a></p>
     </td>
   </tr>
   <tr>
