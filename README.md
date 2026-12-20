@@ -4,7 +4,9 @@
 
 I develop and test mechatronic systems in robotics, motion control and industrial automation.
 
-[Portfolio](https://sergio-beltran-abalos.github.io/en/) · [LinkedIn](https://www.linkedin.com/in/sergio-beltran-abalos) · [ORCID](https://orcid.org/0009-0000-4600-0039) · [Email](mailto:sergio.beltran@utec.edu.pe) · [Robot demo](https://youtube.com/shorts/tFkdfhnoOUY?feature=share)
+**Engineering portfolio** · [sergio-beltran-abalos.github.io](https://sergio-beltran-abalos.github.io/) (ES) · [English version](https://sergio-beltran-abalos.github.io/en/)
+
+[LinkedIn](https://www.linkedin.com/in/sergio-beltran-abalos) · [ORCID](https://orcid.org/0009-0000-4600-0039) · [Email](mailto:sergio.beltran@utec.edu.pe) · [Robot demo](https://youtube.com/shorts/tFkdfhnoOUY?feature=share)
 
 Lima, Peru · Expected graduation: November 2027 · *Available for a six-month internship from January 2027.*
 
