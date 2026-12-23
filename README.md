@@ -82,7 +82,8 @@ Lima, Peru · Expected graduation: November 2027 · *Available for a six-month i
 
 - **Chair / President, IEEE RAS UTEC** (2026–present) — Lead a 10-member board. Organized RAS LATAM 2026 (11 chapters/sections across 7 countries) and Battle RAS 2026 (20 teams across Peru).
   - Coordinated the venue at UTEC, logistics and tournament operations with RAS for the School Robotics League (November 2026), alongside PRECISION and Let's Go Robot.
-- **Undergraduate Researcher, RIC UTEC** (2025–present) — Soft robotic rehabilitation glove and PRISMA 2020 systematic review (~40 studies) on parallel mechanisms for rehabilitation and assistance.
+- **Undergraduate Researcher, RIC UTEC** (2025–present) — Soft robotic rehabilitation glove, high- and low-level controller simulation in MATLAB/Simulink, and PRISMA 2020 systematic review (~40 studies) on parallel mechanisms for rehabilitation and assistance.
+- **Siemens Student Ambassador, Siemens Digital Industries Software** (December 2026–present) — Volunteer student ambassador at UTEC.
 - **Director of Events & Institutional Image, IEEE RAS UTEC** (2025) — Led 40+ robotics and technology initiatives for 100+ students across 6+ universities.
 
 ## Education & recognitions
@@ -96,8 +97,8 @@ CNPS National Finalist · JOPICF 2026 Scientific Poster Presenter · UTEC ELMT 2
 | Area | Tools & technologies |
 | --- | --- |
 | Robotics & control | ROS 2, micro-ROS, RViz2/URDF, DLS IK, OpenCV, MATLAB/Simulink, GA-PI, NARX |
-| Industrial automation | Siemens S7-1200, TIA Portal, Ladder, WinCC KTP700, PROFINET, Factory I/O, FluidSIM, Festo |
-| Embedded & software | C/C++, Python, ESP32, ESP-IDF, Arduino, Raspberry Pi, Git, UART/I2C/SPI/PWM |
+| Industrial automation | Siemens S7-1200, TIA Portal, Ladder, Structured Text, WinCC KTP700, PROFINET, Factory I/O, FluidSIM, Festo |
+| Embedded & software | C/C++, Python, ESP32, ESP-IDF, Arduino, Raspberry Pi, Linux, Git, UART/I2C/SPI/PWM |
 | Electronics, CAD & data | KiCad, Fusion 360, Inventor, R/RStudio, Power BI, Excel |
 
 Spanish (native) · English (advanced, TOEFL ITP).
